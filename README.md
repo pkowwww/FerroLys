@@ -1,5 +1,7 @@
 # ferrolys
 
+![vibe coded](https://img.shields.io/badge/vibe%20coded-purple)
+
 a fast, honest, privacy-first minecraft launcher. rust + slint, material design 3, ru/en. linux only for now.
 
 > early development: it installs minecraft files, but can't launch the game yet.
