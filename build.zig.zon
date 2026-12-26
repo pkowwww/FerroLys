@@ -1,0 +1,19 @@
+.{
+    .name = .ferrolys,
+    .version = "0.1.0",
+    .fingerprint = 0x7aa93d5a12718b11,
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{
+        .dvui = .{
+            .url = "git+https://github.com/david-vanderson/dvui#850cb8e142d13a4651862e65eb3c82fca35c9cdb",
+            .hash = "dvui-0.6.0-dev-AQFJmZ95BAG3MrKYcj8Tk7jHUcqgVucTvZXqs15wy2Vd",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "assets",
+        "i18n",
+    },
+}

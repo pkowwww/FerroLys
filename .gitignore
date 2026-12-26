@@ -10,3 +10,8 @@ opencode.json
 docs/superpowers/plans/
 docs/
 ferrolys-dev-plan.md
+
+# Zig
+.zig-cache/
+zig-out/
+zig-pkg/
